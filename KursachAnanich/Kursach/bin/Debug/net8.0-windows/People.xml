@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfPerson xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Person xsi:type="Doctor">
+    <Name>Петр</Name>
+    <LastName>Капустин</LastName>
+    <Pathronymic>Сергеевич</Pathronymic>
+    <BirthDate>1987-03-14T00:00:00</BirthDate>
+    <Speciality>Хирург</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>Яна</Name>
+    <LastName>Печковская</LastName>
+    <Pathronymic>Сергеевна</Pathronymic>
+    <BirthDate>2004-11-02T00:00:00</BirthDate>
+    <Speciality>Стоматолог</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>Владимир</Name>
+    <LastName>Остапов</LastName>
+    <Pathronymic>Юрьевич</Pathronymic>
+    <BirthDate>1999-02-07T00:00:00</BirthDate>
+    <Speciality>Оториноларинголог</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>Петр</Name>
+    <LastName>Лыжин</LastName>
+    <Pathronymic>Елисеевич</Pathronymic>
+    <BirthDate>1987-03-14T00:00:00</BirthDate>
+    <Speciality>Травматолог</Speciality>
+  </Person>
+  <Person xsi:type="Appointment">
+    <Name>Ахсан</Name>
+    <LastName>Эшовский</LastName>
+    <Pathronymic />
+    <BirthDate>2000-12-11T00:00:00</BirthDate>
+    <Disease>Гангрена</Disease>
+    <Allergy>Лактоза</Allergy>
+    <Procedure>Проведение операции</Procedure>
+    <AppointmentDate>2024-12-29T12:30:00</AppointmentDate>
+  </Person>
+  <Person xsi:type="Appointment">
+    <Name>Сэмми</Name>
+    <LastName>Исса</LastName>
+    <Pathronymic />
+    <BirthDate>2004-01-04T00:00:00</BirthDate>
+    <Disease>Гангрена</Disease>
+    <Allergy>---</Allergy>
+    <Procedure>Проведение операции</Procedure>
+    <AppointmentDate>2025-01-12T15:30:00</AppointmentDate>
+  </Person>
+  <Person xsi:type="Appointment">
+    <Name>Кассиопея</Name>
+    <LastName>Звездная</LastName>
+    <Pathronymic>Эльдаровна</Pathronymic>
+    <BirthDate>2003-09-18T00:00:00</BirthDate>
+    <Disease>---</Disease>
+    <Allergy>---</Allergy>
+    <Procedure>Осмотр</Procedure>
+    <AppointmentDate>2025-01-05T18:30:00</AppointmentDate>
+  </Person>
+  <Person xsi:type="Appointment">
+    <Name>Радомир</Name>
+    <LastName>Лунный</LastName>
+    <Pathronymic>Тихомирович</Pathronymic>
+    <BirthDate>2006-06-10T00:00:00</BirthDate>
+    <Disease>---</Disease>
+    <Allergy>---</Allergy>
+    <Procedure>Осмотр</Procedure>
+    <AppointmentDate>2025-01-13T14:30:00</AppointmentDate>
+  </Person>
+  <Person xsi:type="Appointment">
+    <Name>Никита</Name>
+    <LastName>Чигилов</LastName>
+    <Pathronymic>Андреевич</Pathronymic>
+    <BirthDate>2006-02-15T00:00:00</BirthDate>
+    <Disease>Плохой слух</Disease>
+    <Allergy>---</Allergy>
+    <Procedure>Осмотр</Procedure>
+    <AppointmentDate>2025-01-03T15:00:00</AppointmentDate>
+  </Person>
+  <Person xsi:type="Appointment">
+    <Name>Хирам</Name>
+    <LastName>Галавиз</LastName>
+    <Pathronymic />
+    <BirthDate>2003-12-11T00:00:00</BirthDate>
+    <Disease>---</Disease>
+    <Allergy>---</Allergy>
+    <Procedure>Осмотр</Procedure>
+    <AppointmentDate>2025-01-03T16:00:00</AppointmentDate>
+  </Person>
+</ArrayOfPerson>

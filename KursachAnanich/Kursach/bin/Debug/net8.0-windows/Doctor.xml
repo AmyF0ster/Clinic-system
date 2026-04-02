@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfPerson xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Person xsi:type="Doctor">
+    <Name>Андрей</Name>
+    <LastName>Коржиков</LastName>
+    <Pathronymic>Витальевич</Pathronymic>
+    <BirthDate>1990-08-03T00:00:00</BirthDate>
+    <Speciality>Хирург</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>Яна</Name>
+    <LastName>Печковская</LastName>
+    <Pathronymic>Сергеевна</Pathronymic>
+    <BirthDate>2004-11-02T00:00:00</BirthDate>
+    <Speciality>Стоматолог</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>Владимир</Name>
+    <LastName>Остапов</LastName>
+    <Pathronymic>Юрьевич</Pathronymic>
+    <BirthDate>1999-02-07T00:00:00</BirthDate>
+    <Speciality>Оториноларинголог</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>Петр</Name>
+    <LastName>Лыжин</LastName>
+    <Pathronymic>Елисеевич</Pathronymic>
+    <BirthDate>1987-03-14T00:00:00</BirthDate>
+    <Speciality>Травматолог</Speciality>
+  </Person>
+  <Person xsi:type="Doctor">
+    <Name>asdfgh</Name>
+    <LastName>sdfghjk</LastName>
+    <Pathronymic>sdfghjk</Pathronymic>
+    <BirthDate>2011-12-20T00:00:00</BirthDate>
+    <Speciality>Травматолог</Speciality>
+  </Person>
+</ArrayOfPerson>
